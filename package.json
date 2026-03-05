@@ -1,0 +1,14 @@
+{
+  "name": "qa-assignment",
+  "version": "1.0.0",
+  "description": "QA Automation and Load Testing Assignment",
+  "main": "selenium-test.js",
+  "scripts": {
+    "test": "node e2e/selenium-test.js"
+  },
+  "dependencies": {
+    "chromedriver": "^126.0.5",
+    "dotenv": "^16.6.1",
+    "selenium-webdriver": "^4.41.0"
+  }
+}
